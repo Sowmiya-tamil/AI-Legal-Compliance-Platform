@@ -1,0 +1,1288 @@
+{
+  "status": "success",
+  "best_model": "logistic_regression",
+  "best_f1_score": 0.9793,
+  "training_duration_seconds": 179.22,
+  "models_trained": [
+    "logistic_regression",
+    "random_forest",
+    "svm",
+    "gradient_boosting",
+    "xgboost",
+    "lightgbm",
+    "mlp"
+  ],
+  "model_paths": {
+    "logistic_regression": "C:\\Users\\Admin\\Documents\\DSproject\\models\\logistic_regression.pkl",
+    "random_forest": "C:\\Users\\Admin\\Documents\\DSproject\\models\\random_forest.pkl",
+    "svm": "C:\\Users\\Admin\\Documents\\DSproject\\models\\svm.pkl",
+    "gradient_boosting": "C:\\Users\\Admin\\Documents\\DSproject\\models\\gradient_boosting.pkl",
+    "xgboost": "C:\\Users\\Admin\\Documents\\DSproject\\models\\xgboost.pkl",
+    "lightgbm": "C:\\Users\\Admin\\Documents\\DSproject\\models\\lightgbm.pkl",
+    "mlp": "C:\\Users\\Admin\\Documents\\DSproject\\models\\mlp.pkl"
+  },
+  "best_model_path": "C:\\Users\\Admin\\Documents\\DSproject\\models\\best_pii_classifier.pkl",
+  "dataset_stats": {
+    "total_samples": 2200,
+    "num_classes": 11,
+    "class_distribution": {
+      "PERSON_NAME": 200,
+      "ADDRESS": 200,
+      "ORGANIZATION": 200,
+      "CREDIT_CARD": 200,
+      "AADHAAR": 200,
+      "PAN": 200,
+      "PASSPORT": 200,
+      "DOB": 200,
+      "NON_SENSITIVE": 200,
+      "EMAIL": 200,
+      "PHONE": 200
+    },
+    "class_percentages": {
+      "PERSON_NAME": 9.09,
+      "ADDRESS": 9.09,
+      "ORGANIZATION": 9.09,
+      "CREDIT_CARD": 9.09,
+      "AADHAAR": 9.09,
+      "PAN": 9.09,
+      "PASSPORT": 9.09,
+      "DOB": 9.09,
+      "NON_SENSITIVE": 9.09,
+      "EMAIL": 9.09,
+      "PHONE": 9.09
+    },
+    "text_length_stats": {
+      "min": 52,
+      "max": 117,
+      "mean": 76.84,
+      "median": 76.0
+    },
+    "word_count_stats": {
+      "min": 7,
+      "max": 20,
+      "mean": 11.68
+    },
+    "missing_values": {
+      "text": 0,
+      "label": 0,
+      "pii_value": 200
+    },
+    "duplicate_rows": 205
+  },
+  "train_samples": 1596,
+  "test_samples": 399,
+  "label_classes": [
+    "AADHAAR",
+    "ADDRESS",
+    "CREDIT_CARD",
+    "DOB",
+    "EMAIL",
+    "NON_SENSITIVE",
+    "ORGANIZATION",
+    "PAN",
+    "PASSPORT",
+    "PERSON_NAME",
+    "PHONE"
+  ],
+  "evaluation_results": {
+    "logistic_regression": {
+      "model_name": "logistic_regression",
+      "test_samples": 399,
+      "accuracy": 0.995,
+      "precision_macro": 0.9951,
+      "precision_weighted": 0.9951,
+      "recall_macro": 0.9697,
+      "recall_weighted": 0.995,
+      "f1_macro": 0.9793,
+      "f1_weighted": 0.9945,
+      "roc_auc": 1.0,
+      "classification_report": {
+        "AADHAAR": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "ADDRESS": {
+          "precision": 0.975609756097561,
+          "recall": 1.0,
+          "f1-score": 0.9876543209876543,
+          "support": 40.0
+        },
+        "CREDIT_CARD": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "DOB": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "EMAIL": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "NON_SENSITIVE": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 6.0
+        },
+        "ORGANIZATION": {
+          "precision": 0.9705882352941176,
+          "recall": 1.0,
+          "f1-score": 0.9850746268656716,
+          "support": 33.0
+        },
+        "PAN": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "PASSPORT": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "PERSON_NAME": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "PHONE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "accuracy": 0.9949874686716792,
+        "macro avg": {
+          "precision": 0.9951089083083343,
+          "recall": 0.9696969696969696,
+          "f1-score": 0.9793389952593933,
+          "support": 399.0
+        },
+        "weighted avg": {
+          "precision": 0.9951223107985171,
+          "recall": 0.9949874686716792,
+          "f1-score": 0.9945203897896574,
+          "support": 399.0
+        }
+      },
+      "per_class_metrics": {
+        "AADHAAR": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "ADDRESS": {
+          "precision": 0.9756,
+          "recall": 1.0,
+          "f1_score": 0.9877,
+          "support": 40
+        },
+        "CREDIT_CARD": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "DOB": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "EMAIL": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "NON_SENSITIVE": {
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1_score": 0.8,
+          "support": 6
+        },
+        "ORGANIZATION": {
+          "precision": 0.9706,
+          "recall": 1.0,
+          "f1_score": 0.9851,
+          "support": 33
+        },
+        "PAN": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "PASSPORT": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "PERSON_NAME": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "PHONE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        }
+      }
+    },
+    "random_forest": {
+      "model_name": "random_forest",
+      "test_samples": 399,
+      "accuracy": 0.9799,
+      "precision_macro": 0.9616,
+      "precision_weighted": 0.9796,
+      "recall_macro": 0.9417,
+      "recall_weighted": 0.9799,
+      "f1_macro": 0.9491,
+      "f1_weighted": 0.9791,
+      "roc_auc": 0.9979,
+      "classification_report": {
+        "AADHAAR": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "ADDRESS": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "CREDIT_CARD": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "DOB": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "EMAIL": {
+          "precision": 1.0,
+          "recall": 0.975,
+          "f1-score": 0.9873417721518988,
+          "support": 40.0
+        },
+        "NON_SENSITIVE": {
+          "precision": 0.75,
+          "recall": 0.5,
+          "f1-score": 0.6,
+          "support": 6.0
+        },
+        "ORGANIZATION": {
+          "precision": 0.967741935483871,
+          "recall": 0.9090909090909091,
+          "f1-score": 0.9375,
+          "support": 33.0
+        },
+        "PAN": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "PASSPORT": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "PERSON_NAME": {
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1-score": 0.9523809523809523,
+          "support": 40.0
+        },
+        "PHONE": {
+          "precision": 0.9512195121951219,
+          "recall": 0.975,
+          "f1-score": 0.9629629629629629,
+          "support": 40.0
+        },
+        "accuracy": 0.9799498746867168,
+        "macro avg": {
+          "precision": 0.9616411233427183,
+          "recall": 0.9417355371900826,
+          "f1-score": 0.9491077897723468,
+          "support": 399.0
+        },
+        "weighted avg": {
+          "precision": 0.9795686734897469,
+          "recall": 0.9799498746867168,
+          "f1-score": 0.9790599686712597,
+          "support": 399.0
+        }
+      },
+      "per_class_metrics": {
+        "AADHAAR": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "ADDRESS": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "CREDIT_CARD": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "DOB": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "EMAIL": {
+          "precision": 1.0,
+          "recall": 0.975,
+          "f1_score": 0.9873,
+          "support": 40
+        },
+        "NON_SENSITIVE": {
+          "precision": 0.75,
+          "recall": 0.5,
+          "f1_score": 0.6,
+          "support": 6
+        },
+        "ORGANIZATION": {
+          "precision": 0.9677,
+          "recall": 0.9091,
+          "f1_score": 0.9375,
+          "support": 33
+        },
+        "PAN": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "PASSPORT": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "PERSON_NAME": {
+          "precision": 0.9091,
+          "recall": 1.0,
+          "f1_score": 0.9524,
+          "support": 40
+        },
+        "PHONE": {
+          "precision": 0.9512,
+          "recall": 0.975,
+          "f1_score": 0.963,
+          "support": 40
+        }
+      }
+    },
+    "svm": {
+      "model_name": "svm",
+      "test_samples": 399,
+      "accuracy": 0.995,
+      "precision_macro": 0.9951,
+      "precision_weighted": 0.9951,
+      "recall_macro": 0.9697,
+      "recall_weighted": 0.995,
+      "f1_macro": 0.9793,
+      "f1_weighted": 0.9945,
+      "roc_auc": 0.9998,
+      "classification_report": {
+        "AADHAAR": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "ADDRESS": {
+          "precision": 0.975609756097561,
+          "recall": 1.0,
+          "f1-score": 0.9876543209876543,
+          "support": 40.0
+        },
+        "CREDIT_CARD": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "DOB": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "EMAIL": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "NON_SENSITIVE": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 6.0
+        },
+        "ORGANIZATION": {
+          "precision": 0.9705882352941176,
+          "recall": 1.0,
+          "f1-score": 0.9850746268656716,
+          "support": 33.0
+        },
+        "PAN": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "PASSPORT": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "PERSON_NAME": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "PHONE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "accuracy": 0.9949874686716792,
+        "macro avg": {
+          "precision": 0.9951089083083343,
+          "recall": 0.9696969696969696,
+          "f1-score": 0.9793389952593933,
+          "support": 399.0
+        },
+        "weighted avg": {
+          "precision": 0.9951223107985171,
+          "recall": 0.9949874686716792,
+          "f1-score": 0.9945203897896574,
+          "support": 399.0
+        }
+      },
+      "per_class_metrics": {
+        "AADHAAR": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "ADDRESS": {
+          "precision": 0.9756,
+          "recall": 1.0,
+          "f1_score": 0.9877,
+          "support": 40
+        },
+        "CREDIT_CARD": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "DOB": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "EMAIL": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "NON_SENSITIVE": {
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1_score": 0.8,
+          "support": 6
+        },
+        "ORGANIZATION": {
+          "precision": 0.9706,
+          "recall": 1.0,
+          "f1_score": 0.9851,
+          "support": 33
+        },
+        "PAN": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "PASSPORT": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "PERSON_NAME": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "PHONE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        }
+      }
+    },
+    "gradient_boosting": {
+      "model_name": "gradient_boosting",
+      "test_samples": 399,
+      "accuracy": 0.9825,
+      "precision_macro": 0.9851,
+      "precision_weighted": 0.9841,
+      "recall_macro": 0.9192,
+      "recall_weighted": 0.9825,
+      "f1_macro": 0.9248,
+      "f1_weighted": 0.9785,
+      "roc_auc": 0.9999,
+      "classification_report": {
+        "AADHAAR": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "ADDRESS": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "CREDIT_CARD": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "DOB": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "EMAIL": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "NON_SENSITIVE": {
+          "precision": 1.0,
+          "recall": 0.16666666666666666,
+          "f1-score": 0.2857142857142857,
+          "support": 6.0
+        },
+        "ORGANIZATION": {
+          "precision": 0.9696969696969697,
+          "recall": 0.9696969696969697,
+          "f1-score": 0.9696969696969697,
+          "support": 33.0
+        },
+        "PAN": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "PASSPORT": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "PERSON_NAME": {
+          "precision": 0.8666666666666667,
+          "recall": 0.975,
+          "f1-score": 0.9176470588235294,
+          "support": 40.0
+        },
+        "PHONE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "accuracy": 0.9824561403508771,
+        "macro avg": {
+          "precision": 0.9851239669421488,
+          "recall": 0.9192148760330578,
+          "f1-score": 0.9248234831122532,
+          "support": 399.0
+        },
+        "weighted avg": {
+          "precision": 0.9841269841269842,
+          "recall": 0.9824561403508771,
+          "f1-score": 0.9784966618226237,
+          "support": 399.0
+        }
+      },
+      "per_class_metrics": {
+        "AADHAAR": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "ADDRESS": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "CREDIT_CARD": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "DOB": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "EMAIL": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "NON_SENSITIVE": {
+          "precision": 1.0,
+          "recall": 0.1667,
+          "f1_score": 0.2857,
+          "support": 6
+        },
+        "ORGANIZATION": {
+          "precision": 0.9697,
+          "recall": 0.9697,
+          "f1_score": 0.9697,
+          "support": 33
+        },
+        "PAN": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "PASSPORT": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "PERSON_NAME": {
+          "precision": 0.8667,
+          "recall": 0.975,
+          "f1_score": 0.9176,
+          "support": 40
+        },
+        "PHONE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        }
+      }
+    },
+    "xgboost": {
+      "model_name": "xgboost",
+      "test_samples": 399,
+      "accuracy": 0.985,
+      "precision_macro": 0.9585,
+      "precision_weighted": 0.9868,
+      "recall_macro": 0.972,
+      "recall_weighted": 0.985,
+      "f1_macro": 0.9638,
+      "f1_weighted": 0.9856,
+      "roc_auc": 0.9995,
+      "classification_report": {
+        "AADHAAR": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "ADDRESS": {
+          "precision": 1.0,
+          "recall": 0.975,
+          "f1-score": 0.9873417721518988,
+          "support": 40.0
+        },
+        "CREDIT_CARD": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "DOB": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "EMAIL": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "NON_SENSITIVE": {
+          "precision": 0.625,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.7142857142857143,
+          "support": 6.0
+        },
+        "ORGANIZATION": {
+          "precision": 0.967741935483871,
+          "recall": 0.9090909090909091,
+          "f1-score": 0.9375,
+          "support": 33.0
+        },
+        "PAN": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "PASSPORT": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "PERSON_NAME": {
+          "precision": 0.9512195121951219,
+          "recall": 0.975,
+          "f1-score": 0.9629629629629629,
+          "support": 40.0
+        },
+        "PHONE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "accuracy": 0.9849624060150376,
+        "macro avg": {
+          "precision": 0.9585419497889994,
+          "recall": 0.972038567493113,
+          "f1-score": 0.9638264044909615,
+          "support": 399.0
+        },
+        "weighted avg": {
+          "precision": 0.9868026675658462,
+          "recall": 0.9849624060150376,
+          "f1-score": 0.9855523902012752,
+          "support": 399.0
+        }
+      },
+      "per_class_metrics": {
+        "AADHAAR": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "ADDRESS": {
+          "precision": 1.0,
+          "recall": 0.975,
+          "f1_score": 0.9873,
+          "support": 40
+        },
+        "CREDIT_CARD": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "DOB": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "EMAIL": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "NON_SENSITIVE": {
+          "precision": 0.625,
+          "recall": 0.8333,
+          "f1_score": 0.7143,
+          "support": 6
+        },
+        "ORGANIZATION": {
+          "precision": 0.9677,
+          "recall": 0.9091,
+          "f1_score": 0.9375,
+          "support": 33
+        },
+        "PAN": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "PASSPORT": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "PERSON_NAME": {
+          "precision": 0.9512,
+          "recall": 0.975,
+          "f1_score": 0.963,
+          "support": 40
+        },
+        "PHONE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        }
+      }
+    },
+    "lightgbm": {
+      "model_name": "lightgbm",
+      "test_samples": 399,
+      "accuracy": 0.9774,
+      "precision_macro": 0.9403,
+      "precision_weighted": 0.9815,
+      "recall_macro": 0.9533,
+      "recall_weighted": 0.9774,
+      "f1_macro": 0.9445,
+      "f1_weighted": 0.9789,
+      "roc_auc": 0.9985,
+      "classification_report": {
+        "AADHAAR": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "ADDRESS": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "CREDIT_CARD": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "DOB": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "EMAIL": {
+          "precision": 1.0,
+          "recall": 0.975,
+          "f1-score": 0.9873417721518988,
+          "support": 40.0
+        },
+        "NON_SENSITIVE": {
+          "precision": 0.4444444444444444,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.5333333333333333,
+          "support": 6.0
+        },
+        "ORGANIZATION": {
+          "precision": 1.0,
+          "recall": 0.9696969696969697,
+          "f1-score": 0.9846153846153847,
+          "support": 33.0
+        },
+        "PAN": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "PASSPORT": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "PERSON_NAME": {
+          "precision": 0.9459459459459459,
+          "recall": 0.875,
+          "f1-score": 0.9090909090909091,
+          "support": 40.0
+        },
+        "PHONE": {
+          "precision": 0.9523809523809523,
+          "recall": 1.0,
+          "f1-score": 0.975609756097561,
+          "support": 40.0
+        },
+        "accuracy": 0.9774436090225563,
+        "macro avg": {
+          "precision": 0.9402519402519403,
+          "recall": 0.9533057851239669,
+          "f1-score": 0.9445446504808259,
+          "support": 399.0
+        },
+        "weighted avg": {
+          "precision": 0.9814529889717858,
+          "recall": 0.9774436090225563,
+          "f1-score": 0.9788822185110838,
+          "support": 399.0
+        }
+      },
+      "per_class_metrics": {
+        "AADHAAR": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "ADDRESS": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "CREDIT_CARD": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "DOB": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "EMAIL": {
+          "precision": 1.0,
+          "recall": 0.975,
+          "f1_score": 0.9873,
+          "support": 40
+        },
+        "NON_SENSITIVE": {
+          "precision": 0.4444,
+          "recall": 0.6667,
+          "f1_score": 0.5333,
+          "support": 6
+        },
+        "ORGANIZATION": {
+          "precision": 1.0,
+          "recall": 0.9697,
+          "f1_score": 0.9846,
+          "support": 33
+        },
+        "PAN": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "PASSPORT": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "PERSON_NAME": {
+          "precision": 0.9459,
+          "recall": 0.875,
+          "f1_score": 0.9091,
+          "support": 40
+        },
+        "PHONE": {
+          "precision": 0.9524,
+          "recall": 1.0,
+          "f1_score": 0.9756,
+          "support": 40
+        }
+      }
+    },
+    "mlp": {
+      "model_name": "mlp",
+      "test_samples": 399,
+      "accuracy": 0.9825,
+      "precision_macro": 0.8942,
+      "precision_weighted": 0.9685,
+      "recall_macro": 0.9068,
+      "recall_weighted": 0.9825,
+      "f1_macro": 0.9002,
+      "f1_weighted": 0.9752,
+      "roc_auc": 0.9813,
+      "classification_report": {
+        "AADHAAR": {
+          "precision": 0.9302325581395349,
+          "recall": 1.0,
+          "f1-score": 0.963855421686747,
+          "support": 40.0
+        },
+        "ADDRESS": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "CREDIT_CARD": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "DOB": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "EMAIL": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "NON_SENSITIVE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 6.0
+        },
+        "ORGANIZATION": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 33.0
+        },
+        "PAN": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "PASSPORT": {
+          "precision": 0.975609756097561,
+          "recall": 1.0,
+          "f1-score": 0.9876543209876543,
+          "support": 40.0
+        },
+        "PERSON_NAME": {
+          "precision": 1.0,
+          "recall": 0.975,
+          "f1-score": 0.9873417721518988,
+          "support": 40.0
+        },
+        "PHONE": {
+          "precision": 0.9302325581395349,
+          "recall": 1.0,
+          "f1-score": 0.963855421686747,
+          "support": 40.0
+        },
+        "accuracy": 0.9824561403508771,
+        "macro avg": {
+          "precision": 0.8941886247615117,
+          "recall": 0.9068181818181817,
+          "f1-score": 0.9002460851375497,
+          "support": 399.0
+        },
+        "weighted avg": {
+          "precision": 0.9685288092608151,
+          "recall": 0.9824561403508771,
+          "f1-score": 0.9752087154399045,
+          "support": 399.0
+        }
+      },
+      "per_class_metrics": {
+        "AADHAAR": {
+          "precision": 0.9302,
+          "recall": 1.0,
+          "f1_score": 0.9639,
+          "support": 40
+        },
+        "ADDRESS": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "CREDIT_CARD": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "DOB": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "EMAIL": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "NON_SENSITIVE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 6
+        },
+        "ORGANIZATION": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 33
+        },
+        "PAN": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 40
+        },
+        "PASSPORT": {
+          "precision": 0.9756,
+          "recall": 1.0,
+          "f1_score": 0.9877,
+          "support": 40
+        },
+        "PERSON_NAME": {
+          "precision": 1.0,
+          "recall": 0.975,
+          "f1_score": 0.9873,
+          "support": 40
+        },
+        "PHONE": {
+          "precision": 0.9302,
+          "recall": 1.0,
+          "f1_score": 0.9639,
+          "support": 40
+        }
+      }
+    }
+  },
+  "comparison_table": [
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": "0.9950",
+      "F1 (Macro)": "0.9793",
+      "F1 (Weighted)": "0.9945",
+      "Precision": "0.9951",
+      "Recall": "0.9697",
+      "ROC-AUC": "1.0000",
+      "Test Samples": 399
+    },
+    {
+      "Model": "Svm",
+      "Accuracy": "0.9950",
+      "F1 (Macro)": "0.9793",
+      "F1 (Weighted)": "0.9945",
+      "Precision": "0.9951",
+      "Recall": "0.9697",
+      "ROC-AUC": "0.9998",
+      "Test Samples": 399
+    },
+    {
+      "Model": "Xgboost",
+      "Accuracy": "0.9850",
+      "F1 (Macro)": "0.9638",
+      "F1 (Weighted)": "0.9856",
+      "Precision": "0.9585",
+      "Recall": "0.9720",
+      "ROC-AUC": "0.9995",
+      "Test Samples": 399
+    },
+    {
+      "Model": "Random Forest",
+      "Accuracy": "0.9799",
+      "F1 (Macro)": "0.9491",
+      "F1 (Weighted)": "0.9791",
+      "Precision": "0.9616",
+      "Recall": "0.9417",
+      "ROC-AUC": "0.9979",
+      "Test Samples": 399
+    },
+    {
+      "Model": "Lightgbm",
+      "Accuracy": "0.9774",
+      "F1 (Macro)": "0.9445",
+      "F1 (Weighted)": "0.9789",
+      "Precision": "0.9403",
+      "Recall": "0.9533",
+      "ROC-AUC": "0.9985",
+      "Test Samples": 399
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Accuracy": "0.9825",
+      "F1 (Macro)": "0.9248",
+      "F1 (Weighted)": "0.9785",
+      "Precision": "0.9851",
+      "Recall": "0.9192",
+      "ROC-AUC": "0.9999",
+      "Test Samples": 399
+    },
+    {
+      "Model": "Mlp",
+      "Accuracy": "0.9825",
+      "F1 (Macro)": "0.9002",
+      "F1 (Weighted)": "0.9752",
+      "Precision": "0.8942",
+      "Recall": "0.9068",
+      "ROC-AUC": "0.9813",
+      "Test Samples": 399
+    }
+  ]
+}

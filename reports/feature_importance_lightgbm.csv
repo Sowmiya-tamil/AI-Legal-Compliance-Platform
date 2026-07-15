@@ -1,0 +1,101 @@
+rank,feature,importance
+1,data,1812.0
+2,aadhaar,777.0
+3,number,694.0
+4,passport,551.0
+5,card,546.0
+6,pan,410.0
+7,records,321.0
+8,address,314.0
+9,compliance,279.0
+10,company,269.0
+11,com,266.0
+12,born,223.0
+13,issued,186.0
+14,birth,186.0
+15,contact,155.0
+16,gdpr,137.0
+17,registered,132.0
+18,card number,130.0
+19,please,126.0
+20,employee,125.0
+21,must,120.0
+22,customer,114.0
+23,email,110.0
+24,dob,100.0
+25,date,97.0
+26,account,96.0
+27,business,95.0
+28,income,85.0
+29,correspondence,83.0
+30,tax,81.0
+31,filed,80.0
+32,audit,73.0
+33,verification,72.0
+34,linked,71.0
+35,per,68.0
+36,sent,66.0
+37,individual,61.0
+38,no,60.0
+39,wing,59.0
+40,policy,59.0
+41,in,59.0
+42,phone,59.0
+43,bank,58.0
+44,income tax,58.0
+45,via,57.0
+46,flat,54.0
+47,plot,53.0
+48,between,53.0
+49,pradesh,53.0
+50,documents,49.0
+51,call,49.0
+52,officer,49.0
+53,data subject,48.0
+54,mobile,47.0
+55,monday,46.0
+56,data controller,45.0
+57,travel,44.0
+58,road,41.0
+59,claim,41.0
+60,credit,40.0
+61,available,39.0
+62,international,39.0
+63,privacy,39.0
+64,park,36.0
+65,contract,36.0
+66,send,33.0
+67,data protection,31.0
+68,requires,31.0
+69,india,30.0
+70,form,27.0
+71,processed,27.0
+72,signed,26.0
+73,required,26.0
+74,system,26.0
+75,subject,25.0
+76,year,25.0
+77,authentication,24.0
+78,privacy act,24.0
+79,lists,23.0
+80,support,23.0
+81,department,23.0
+82,91,22.0
+83,access,21.0
+84,between company,21.0
+85,personal,19.0
+86,transfers,19.0
+87,certificate,19.0
+88,processing,19.0
+89,controller,18.0
+90,yahoo,18.0
+91,application,18.0
+92,reported,16.0
+93,submitted,14.0
+94,ending,13.0
+95,email address,9.0
+96,applicant,9.0
+97,insurance,7.0
+98,purposes,7.0
+99,data access,6.0
+100,card ending,6.0
